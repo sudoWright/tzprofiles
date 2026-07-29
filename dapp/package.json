@@ -14,7 +14,7 @@
     "eslint": "^7.23.0",
     "eslint-plugin-svelte3": "^3.1.2",
     "mini-css-extract-plugin": "^1.5.1",
-    "postcss": "^8.2.8",
+    "postcss": "^8.5.18",
     "postcss-load-config": "^3.0.1",
     "postcss-loader": "^5.2.0",
     "precss": "^4.0.0",
